@@ -13,7 +13,6 @@ HEAD
 
 ---
 
-origin/Final_Version
 # PPS Smart Energy Assistant
 **Python prototype | Global Acting in IT | Pretoria, South Africa**
 
