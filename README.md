@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+HEAD
 =======
 > Release 3.2: complete team CSV included. `train-all` trains all three model pipelines. See [START_HERE.md](START_HERE.md) for current instructions.
 
@@ -13,7 +13,7 @@
 
 ---
 
->>>>>>> origin/Final_Version
+origin/Final_Version
 # PPS Smart Energy Assistant
 **Python prototype | Global Acting in IT | Pretoria, South Africa**
 
